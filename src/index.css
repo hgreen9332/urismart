@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 隐藏滚动条（scrollbar-hide） */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* iOS 底部安全区 padding（pb-safe） */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 让 body 占满高度，背景统一 */
+html,
+body,
+#root {
+  height: 100%;
+}
